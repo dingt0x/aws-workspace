@@ -1,0 +1,270 @@
+{
+  "versioned_buckets": [
+    {
+      "account": "odp-odp-nprod",
+      "bucket": "odp-cn-nprod",
+      "region": "cn-northwest-1",
+      "total_size_gb": 52.16,
+      "avg_versions": 2.0,
+      "old_version_size_gb": 25.71,
+      "old_version_cost": 4.5,
+      "monthly_cost": 9.12
+    },
+    {
+      "account": "odp-odp-nprod",
+      "bucket": "odp-cn-nprod-purpose",
+      "region": "cn-northwest-1",
+      "total_size_gb": 11314.41,
+      "avg_versions": 2.3,
+      "old_version_size_gb": 6364.36,
+      "old_version_cost": 1113.13,
+      "monthly_cost": 1978.89
+    },
+    {
+      "account": "odp-odp-nprod",
+      "bucket": "odp-cn-nprod-raw",
+      "region": "cn-northwest-1",
+      "total_size_gb": 190.17,
+      "avg_versions": 16.7,
+      "old_version_size_gb": 178.76,
+      "old_version_cost": 31.27,
+      "monthly_cost": 33.26
+    },
+    {
+      "account": "odp-odp-nprod",
+      "bucket": "odp-cn-nprod-s3-replication-poc",
+      "region": "cn-northwest-1",
+      "total_size_gb": 273.38,
+      "avg_versions": 1.9,
+      "old_version_size_gb": 125.75,
+      "old_version_cost": 21.99,
+      "monthly_cost": 47.81
+    },
+    {
+      "account": "odp-odp-prod",
+      "bucket": "odp-cn-prod-ds-start",
+      "region": "cn-northwest-1",
+      "total_size_gb": 70.18,
+      "avg_versions": 4.8,
+      "old_version_size_gb": 55.44,
+      "old_version_cost": 9.7,
+      "monthly_cost": 12.27
+    },
+    {
+      "account": "odp-dst-asc-cn",
+      "bucket": "asc-logs-for-cn-siem",
+      "region": "cn-northwest-1",
+      "total_size_gb": 13.98,
+      "avg_versions": 7.3,
+      "old_version_size_gb": 12.07,
+      "old_version_cost": 2.11,
+      "monthly_cost": 2.45
+    }
+  ],
+  "log_buckets": [
+    {
+      "account": "odp-odp-nprod",
+      "bucket": "odp-cn-nprod-cloudtriallog",
+      "region": "cn-northwest-1",
+      "total_size_gb": 356.33,
+      "archivable_size_gb": 178.16,
+      "current_cost": 62.32,
+      "potential_saving": 24.94
+    },
+    {
+      "account": "odp-odp-nprod",
+      "bucket": "odp-cn-nprod-emr-multimaster-s3logs",
+      "region": "cn-northwest-1",
+      "total_size_gb": 111.08,
+      "archivable_size_gb": 55.54,
+      "current_cost": 19.43,
+      "potential_saving": 7.78
+    },
+    {
+      "account": "odp-odp-nprod",
+      "bucket": "odp-nprod-logs-for-cn-siem",
+      "region": "cn-northwest-1",
+      "total_size_gb": 5.8,
+      "archivable_size_gb": 2.9,
+      "current_cost": 1.01,
+      "potential_saving": 0.41
+    },
+    {
+      "account": "odp-odp-nprod",
+      "bucket": "odp-nprod-logs-to-cirt",
+      "region": "cn-northwest-1",
+      "total_size_gb": 71.08,
+      "archivable_size_gb": 35.54,
+      "current_cost": 12.43,
+      "potential_saving": 4.98
+    },
+    {
+      "account": "odp-odp-prod",
+      "bucket": "aws-logs-193909384525-cn-northwest-1",
+      "region": "cn-northwest-1",
+      "total_size_gb": 20.17,
+      "archivable_size_gb": 10.09,
+      "current_cost": 3.53,
+      "potential_saving": 1.41
+    },
+    {
+      "account": "odp-odp-prod",
+      "bucket": "odp-cn-prod-emr-multimaster-log",
+      "region": "cn-northwest-1",
+      "total_size_gb": 1364.6,
+      "archivable_size_gb": 682.3,
+      "current_cost": 238.67,
+      "potential_saving": 95.52
+    },
+    {
+      "account": "odp-odp-prod",
+      "bucket": "odp-cn-prod-logs",
+      "region": "cn-northwest-1",
+      "total_size_gb": 5.02,
+      "archivable_size_gb": 2.51,
+      "current_cost": 0.88,
+      "potential_saving": 0.35
+    },
+    {
+      "account": "odp-odp-prod",
+      "bucket": "odp-prod-logs-for-cn-siem",
+      "region": "cn-northwest-1",
+      "total_size_gb": 14.46,
+      "archivable_size_gb": 7.23,
+      "current_cost": 2.53,
+      "potential_saving": 1.01
+    },
+    {
+      "account": "odp-odp-prod",
+      "bucket": "odp-prod-logs-to-cirt",
+      "region": "cn-northwest-1",
+      "total_size_gb": 4457.74,
+      "archivable_size_gb": 2228.87,
+      "current_cost": 779.66,
+      "potential_saving": 312.04
+    },
+    {
+      "account": "odp-dst-asc-cn",
+      "bucket": "asc-logs-for-cn-siem",
+      "region": "cn-northwest-1",
+      "total_size_gb": 13.98,
+      "archivable_size_gb": 6.99,
+      "current_cost": 2.45,
+      "potential_saving": 0.98
+    },
+    {
+      "account": "odp-dst-asc-cn",
+      "bucket": "asc-logs-to-cirt",
+      "region": "cn-northwest-1",
+      "total_size_gb": 44.72,
+      "archivable_size_gb": 22.36,
+      "current_cost": 7.82,
+      "potential_saving": 3.13
+    },
+    {
+      "account": "odp-dst-dev-cn",
+      "bucket": "aws-cloudtrail-logs-441968874160-782975ba",
+      "region": "cn-northwest-1",
+      "total_size_gb": 86.78,
+      "archivable_size_gb": 43.39,
+      "current_cost": 15.18,
+      "potential_saving": 6.07
+    },
+    {
+      "account": "odp-dst-prd-cn",
+      "bucket": "gehc-dst-prd-cn-450214542126-cloudtrail-log",
+      "region": "cn-northwest-1",
+      "total_size_gb": 145.79,
+      "archivable_size_gb": 72.89,
+      "current_cost": 25.5,
+      "potential_saving": 10.21
+    },
+    {
+      "account": "odp-dst-prd-cn",
+      "bucket": "prd-rovr-logviewer-s3-bucket",
+      "region": "cn-northwest-1",
+      "total_size_gb": 5.54,
+      "archivable_size_gb": 2.77,
+      "current_cost": 0.97,
+      "potential_saving": 0.39
+    },
+    {
+      "account": "odp-dst-stg-cn",
+      "bucket": "gehc-dst-stg-cn-cloudtrail-logs",
+      "region": "cn-northwest-1",
+      "total_size_gb": 174.99,
+      "archivable_size_gb": 87.5,
+      "current_cost": 30.61,
+      "potential_saving": 12.25
+    },
+    {
+      "account": "odp-dst-stg-cn",
+      "bucket": "stg-ffa-ecsui-cn-logs",
+      "region": "cn-northwest-1",
+      "total_size_gb": 38.08,
+      "archivable_size_gb": 19.04,
+      "current_cost": 6.66,
+      "potential_saving": 2.67
+    },
+    {
+      "account": "odp-dst-stg-cn",
+      "bucket": "stg-rovr-logviewer-s3-bucket",
+      "region": "cn-northwest-1",
+      "total_size_gb": 6.49,
+      "archivable_size_gb": 3.25,
+      "current_cost": 1.14,
+      "potential_saving": 0.45
+    },
+    {
+      "account": "odp-dst-rsvp-cn",
+      "bucket": "rsvp-logs-for-cn-siem",
+      "region": "cn-northwest-1",
+      "total_size_gb": 7.62,
+      "archivable_size_gb": 3.81,
+      "current_cost": 1.33,
+      "potential_saving": 0.53
+    },
+    {
+      "account": "odp-dst-rsvp-cn",
+      "bucket": "rsvp-logs-to-cirt",
+      "region": "cn-northwest-1",
+      "total_size_gb": 48.11,
+      "archivable_size_gb": 24.05,
+      "current_cost": 8.41,
+      "potential_saving": 3.37
+    },
+    {
+      "account": "odp-inspect-cn",
+      "bucket": "dst-cn-logs",
+      "region": "cn-northwest-1",
+      "total_size_gb": 1160.44,
+      "archivable_size_gb": 580.22,
+      "current_cost": 202.96,
+      "potential_saving": 81.23
+    },
+    {
+      "account": "odp-inspect-cn",
+      "bucket": "dst-logs-for-cn-siem",
+      "region": "cn-northwest-1",
+      "total_size_gb": 1739.83,
+      "archivable_size_gb": 869.91,
+      "current_cost": 304.3,
+      "potential_saving": 121.79
+    },
+    {
+      "account": "odp-inspect-cn",
+      "bucket": "gehc-inspect-cn-elk",
+      "region": "cn-northwest-1",
+      "total_size_gb": 31211.63,
+      "archivable_size_gb": 15605.82,
+      "current_cost": 5458.91,
+      "potential_saving": 2184.81
+    }
+  ],
+  "summary": {
+    "old_version_saving": 1182.7,
+    "log_archive_saving": 2876.32,
+    "total_monthly_saving": 4059.0200000000004,
+    "total_yearly_saving": 48708.240000000005
+  }
+}

@@ -1,0 +1,1467 @@
+[
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-north-1",
+    "bucket": "aws-ecr-repoimages",
+    "size_gb": 0.59,
+    "objects": 26,
+    "monthly_cost": 0.1,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "aws-glue-assets-193198849623-cn-northwest-1",
+    "size_gb": 0.06,
+    "objects": 189,
+    "monthly_cost": 0.01,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod",
+    "size_gb": 52.16,
+    "objects": 559,
+    "monthly_cost": 9.12,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 1.37
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-cicd",
+    "size_gb": 0.09,
+    "objects": 1,
+    "monthly_cost": 0.02,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-cloudtriallog",
+    "size_gb": 356.33,
+    "objects": 3048329,
+    "monthly_cost": 62.32,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 9.35
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-dl",
+    "size_gb": 1.18,
+    "objects": 53,
+    "monthly_cost": 0.21,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-ds",
+    "size_gb": 0.01,
+    "objects": 42,
+    "monthly_cost": 0.0,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-ds-pa",
+    "size_gb": 7817.81,
+    "objects": 445100,
+    "monthly_cost": 1367.33,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 205.1
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-ds-start",
+    "size_gb": 0.93,
+    "objects": 66130,
+    "monthly_cost": 0.16,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-emr-bootstrap",
+    "size_gb": 0.03,
+    "objects": 51,
+    "monthly_cost": 0.01,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-emr-multimaster-s3logs",
+    "size_gb": 111.08,
+    "objects": 1335174,
+    "monthly_cost": 19.43,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 2.91
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-enterprise-data-extract",
+    "size_gb": 9885.18,
+    "objects": 225336,
+    "monthly_cost": 1728.92,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 259.34
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-logs",
+    "size_gb": 1.05,
+    "objects": 52860,
+    "monthly_cost": 0.18,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-magellan",
+    "size_gb": 0.04,
+    "objects": 82,
+    "monthly_cost": 0.01,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-magellan-mdp",
+    "size_gb": 0.15,
+    "objects": 865,
+    "monthly_cost": 0.03,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-magellan-mdp-ent",
+    "size_gb": 21.32,
+    "objects": 75,
+    "monthly_cost": 3.73,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 0.56
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-purpose",
+    "size_gb": 11314.41,
+    "objects": 51108374,
+    "monthly_cost": 1978.89,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 296.83
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-raw",
+    "size_gb": 190.17,
+    "objects": 3410,
+    "monthly_cost": 33.26,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 4.99
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-s3-replication-poc",
+    "size_gb": 273.38,
+    "objects": 1215,
+    "monthly_cost": 47.81,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 7.17
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-spotfire",
+    "size_gb": 1.61,
+    "objects": 358,
+    "monthly_cost": 0.28,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-ssm-logs",
+    "size_gb": 2.47,
+    "objects": 5452,
+    "monthly_cost": 0.43,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-nprod-terraform",
+    "size_gb": 0.09,
+    "objects": 1388,
+    "monthly_cost": 0.02,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-nprod-logs-for-cn-siem",
+    "size_gb": 5.8,
+    "objects": 2318179,
+    "monthly_cost": 1.01,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-nprod-logs-to-cirt",
+    "size_gb": 71.08,
+    "objects": 859519,
+    "monthly_cost": 12.43,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 1.86
+  },
+  {
+    "account_id": "193198849623",
+    "account_name": "odp-odp-nprod",
+    "region": "cn-northwest-1",
+    "bucket": "start.gehealthcare.cn",
+    "size_gb": 0.48,
+    "objects": 14,
+    "monthly_cost": 0.08,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "aws-glue-assets-193909384525-cn-northwest-1",
+    "size_gb": 85.71,
+    "objects": 9488,
+    "monthly_cost": 14.99,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 2.25
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "aws-logs-193909384525-cn-northwest-1",
+    "size_gb": 20.17,
+    "objects": 998603,
+    "monthly_cost": 3.53,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 0.53
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-agents",
+    "size_gb": 0.52,
+    "objects": 245,
+    "monthly_cost": 0.09,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-cicd",
+    "size_gb": 0.02,
+    "objects": 2,
+    "monthly_cost": 0.0,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-cloud-trail-logs",
+    "size_gb": 0.17,
+    "objects": 22034,
+    "monthly_cost": 0.03,
+    "has_lifecycle": true,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-dl",
+    "size_gb": 1.18,
+    "objects": 52,
+    "monthly_cost": 0.21,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-ds-pa",
+    "size_gb": 146019.96,
+    "objects": 791830892,
+    "monthly_cost": 25538.89,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 3830.83
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-ds-pa-devops",
+    "size_gb": 729.9,
+    "objects": 31290,
+    "monthly_cost": 127.66,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 19.15
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-ds-start",
+    "size_gb": 70.18,
+    "objects": 3415877,
+    "monthly_cost": 12.27,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 1.84
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-ds-start.gehealthcare.cn",
+    "size_gb": 0.48,
+    "objects": 17,
+    "monthly_cost": 0.08,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-emr-bootstrap",
+    "size_gb": 0.41,
+    "objects": 181,
+    "monthly_cost": 0.07,
+    "has_lifecycle": true,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-emr-multimaster-log",
+    "size_gb": 1364.6,
+    "objects": 62256520,
+    "monthly_cost": 238.67,
+    "has_lifecycle": true,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-enterprise-data-extract",
+    "size_gb": 166.04,
+    "objects": 43911,
+    "monthly_cost": 29.04,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 4.36
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-logs",
+    "size_gb": 5.02,
+    "objects": 24798,
+    "monthly_cost": 0.88,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-magellan-ct",
+    "size_gb": 0.08,
+    "objects": 157,
+    "monthly_cost": 0.01,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-magellan-mdp",
+    "size_gb": 92.81,
+    "objects": 2377,
+    "monthly_cost": 16.23,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 2.43
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-magellan-mr",
+    "size_gb": 42.92,
+    "objects": 541,
+    "monthly_cost": 7.51,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 1.13
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-purpose",
+    "size_gb": 35130.21,
+    "objects": 85274689,
+    "monthly_cost": 6144.27,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-raw",
+    "size_gb": 131764.0,
+    "objects": 4910856,
+    "monthly_cost": 23045.52,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-replication-bucket-1",
+    "size_gb": 513.98,
+    "objects": 3905054,
+    "monthly_cost": 89.9,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-terraform",
+    "size_gb": 14.2,
+    "objects": 17663,
+    "monthly_cost": 2.48,
+    "has_lifecycle": true,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-cn-prod-test",
+    "size_gb": 35.65,
+    "objects": 878,
+    "monthly_cost": 6.24,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0.94
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-prod-logs-for-cn-siem",
+    "size_gb": 14.46,
+    "objects": 1546478,
+    "monthly_cost": 2.53,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193909384525",
+    "account_name": "odp-odp-prod",
+    "region": "cn-northwest-1",
+    "bucket": "odp-prod-logs-to-cirt",
+    "size_gb": 4457.74,
+    "objects": 5787038,
+    "monthly_cost": 779.66,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "976481174057",
+    "account_name": "odp-dst-asc-cn",
+    "region": "cn-northwest-1",
+    "bucket": "asc-logs-for-cn-siem",
+    "size_gb": 13.98,
+    "objects": 19139217,
+    "monthly_cost": 2.45,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0.37
+  },
+  {
+    "account_id": "976481174057",
+    "account_name": "odp-dst-asc-cn",
+    "region": "cn-northwest-1",
+    "bucket": "asc-logs-to-cirt",
+    "size_gb": 44.72,
+    "objects": 610286,
+    "monthly_cost": 7.82,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 1.17
+  },
+  {
+    "account_id": "976481174057",
+    "account_name": "odp-dst-asc-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dst-asc-cn-decipher-prod",
+    "size_gb": 2.69,
+    "objects": 2887321,
+    "monthly_cost": 0.47,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "976481174057",
+    "account_name": "odp-dst-asc-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dst-asc-cn-ss-prod",
+    "size_gb": 269.22,
+    "objects": 1663834,
+    "monthly_cost": 47.09,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 7.06
+  },
+  {
+    "account_id": "976481174057",
+    "account_name": "odp-dst-asc-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dst-asc-cn-ss-stage",
+    "size_gb": 1.43,
+    "objects": 391,
+    "monthly_cost": 0.25,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "976481174057",
+    "account_name": "odp-dst-asc-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-asc-cn-mgmt",
+    "size_gb": 537.57,
+    "objects": 21539,
+    "monthly_cost": 94.02,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 14.1
+  },
+  {
+    "account_id": "441968874160",
+    "account_name": "odp-dst-dev-cn",
+    "region": "cn-northwest-1",
+    "bucket": "aws-cloudtrail-logs-441968874160-782975ba",
+    "size_gb": 86.78,
+    "objects": 420665,
+    "monthly_cost": 15.18,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 2.28
+  },
+  {
+    "account_id": "441968874160",
+    "account_name": "odp-dst-dev-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dev-gr-ffa-cn-static",
+    "size_gb": 6.82,
+    "objects": 155263,
+    "monthly_cost": 1.19,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "441968874160",
+    "account_name": "odp-dst-dev-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dev-rs-analytics-studio-datapack-s3-bucket",
+    "size_gb": 11.47,
+    "objects": 45279,
+    "monthly_cost": 2.01,
+    "has_lifecycle": true,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "441968874160",
+    "account_name": "odp-dst-dev-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dev-rs-analytics-studio-s3",
+    "size_gb": 0.56,
+    "objects": 430,
+    "monthly_cost": 0.1,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "441968874160",
+    "account_name": "odp-dst-dev-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dev-rs-mapped-output-s3",
+    "size_gb": 0.01,
+    "objects": 1514,
+    "monthly_cost": 0.0,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "441968874160",
+    "account_name": "odp-dst-dev-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-dev-cn-mgmt",
+    "size_gb": 218.52,
+    "objects": 7049,
+    "monthly_cost": 38.22,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 5.73
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dst-ffa-cn-sprsnap-prod",
+    "size_gb": 344.73,
+    "objects": 2795,
+    "monthly_cost": 60.29,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 9.04
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-prd-cn-450214542126-cloudtrail-log",
+    "size_gb": 145.79,
+    "objects": 653849,
+    "monthly_cost": 25.5,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 3.82
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-prd-cn-logs-for-siem",
+    "size_gb": 0.43,
+    "objects": 1247363,
+    "monthly_cost": 0.08,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-prd-cn-mgmt",
+    "size_gb": 765.73,
+    "objects": 266200,
+    "monthly_cost": 133.93,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 20.09
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "iscst-asc-cn-ss-prd",
+    "size_gb": 6.79,
+    "objects": 192402,
+    "monthly_cost": 1.19,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-gr-ffa-cn-static",
+    "size_gb": 30.61,
+    "objects": 650213,
+    "monthly_cost": 5.35,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 0.8
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-iscst-asc-cn-sprsnap",
+    "size_gb": 11.03,
+    "objects": 294,
+    "monthly_cost": 1.93,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 0.29
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-prd-qualys-s3-bucket",
+    "size_gb": 0.76,
+    "objects": 2,
+    "monthly_cost": 0.13,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-rovr-logviewer-s3-bucket",
+    "size_gb": 5.54,
+    "objects": 458,
+    "monthly_cost": 0.97,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-rs-analytics-studio-datapack-s3-bucket",
+    "size_gb": 4433.53,
+    "objects": 21913767,
+    "monthly_cost": 775.42,
+    "has_lifecycle": true,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-rs-analytics-studio-s3",
+    "size_gb": 4786.75,
+    "objects": 21795445,
+    "monthly_cost": 837.2,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 125.58
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-rs-analytics-studio-s3-gehc",
+    "size_gb": 1655.25,
+    "objects": 5772415,
+    "monthly_cost": 289.5,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 43.43
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-rs-mapped-output-s3",
+    "size_gb": 1.55,
+    "objects": 683906,
+    "monthly_cost": 0.27,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "450214542126",
+    "account_name": "odp-dst-prd-cn",
+    "region": "cn-northwest-1",
+    "bucket": "prd-rsvp-stream-events-s3-cn",
+    "size_gb": 0.02,
+    "objects": 33007,
+    "monthly_cost": 0.0,
+    "has_lifecycle": true,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "aws-glue-assets-442019861593-cn-northwest-1",
+    "size_gb": 0.01,
+    "objects": 58,
+    "monthly_cost": 0.0,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dst-ffa-cn-sprsnap-stage",
+    "size_gb": 36.64,
+    "objects": 452,
+    "monthly_cost": 6.41,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 0.96
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-stg-cn-cloudtrail-logs",
+    "size_gb": 174.99,
+    "objects": 884752,
+    "monthly_cost": 30.61,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 4.59
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-stg-cn-mgmt",
+    "size_gb": 2163.64,
+    "objects": 573411,
+    "monthly_cost": 378.42,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 56.76
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-stg-cn-var-logs",
+    "size_gb": 0.46,
+    "objects": 1256287,
+    "monthly_cost": 0.08,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "iscst-asc-cn-ss-stg",
+    "size_gb": 0.01,
+    "objects": 30,
+    "monthly_cost": 0.0,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-ffa-cn-ui",
+    "size_gb": 0.38,
+    "objects": 98014,
+    "monthly_cost": 0.07,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-ffa-ecsui-cn-logs",
+    "size_gb": 38.08,
+    "objects": 1443239,
+    "monthly_cost": 6.66,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 1.0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-gr-ffa-cn-static",
+    "size_gb": 7934.69,
+    "objects": 54862209,
+    "monthly_cost": 1387.78,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 208.17
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-rovr-logviewer-s3-bucket",
+    "size_gb": 6.49,
+    "objects": 366,
+    "monthly_cost": 1.14,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-rs-analytics-studio-datapack-s3-bucket",
+    "size_gb": 236.38,
+    "objects": 1507211,
+    "monthly_cost": 41.34,
+    "has_lifecycle": true,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-rs-analytics-studio-s3",
+    "size_gb": 832.41,
+    "objects": 1923926,
+    "monthly_cost": 145.59,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 21.84
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-rs-analytics-studio-s3-gehc",
+    "size_gb": 3.57,
+    "objects": 1366478,
+    "monthly_cost": 0.62,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-rs-mapped-output-s3",
+    "size_gb": 1.08,
+    "objects": 31931,
+    "monthly_cost": 0.19,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "442019861593",
+    "account_name": "odp-dst-stg-cn",
+    "region": "cn-northwest-1",
+    "bucket": "stg-stg-qualys-s3-bucket",
+    "size_gb": 2.34,
+    "objects": 4,
+    "monthly_cost": 0.41,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193115319963",
+    "account_name": "odp-dst-rsvp-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-rsvp-cn-ansible",
+    "size_gb": 0.92,
+    "objects": 62173,
+    "monthly_cost": 0.16,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193115319963",
+    "account_name": "odp-dst-rsvp-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-dst-rsvp-cn-mgmt",
+    "size_gb": 806.76,
+    "objects": 19572,
+    "monthly_cost": 141.1,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 21.17
+  },
+  {
+    "account_id": "193115319963",
+    "account_name": "odp-dst-rsvp-cn",
+    "region": "cn-northwest-1",
+    "bucket": "rsvp-logs-for-cn-siem",
+    "size_gb": 7.62,
+    "objects": 4302677,
+    "monthly_cost": 1.33,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "193115319963",
+    "account_name": "odp-dst-rsvp-cn",
+    "region": "cn-northwest-1",
+    "bucket": "rsvp-logs-to-cirt",
+    "size_gb": 48.11,
+    "objects": 632960,
+    "monthly_cost": 8.41,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 1.26
+  },
+  {
+    "account_id": "194112078216",
+    "account_name": "odp-inspect-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dst-cn-logs",
+    "size_gb": 1160.44,
+    "objects": 4382249,
+    "monthly_cost": 202.96,
+    "has_lifecycle": true,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  },
+  {
+    "account_id": "194112078216",
+    "account_name": "odp-inspect-cn",
+    "region": "cn-northwest-1",
+    "bucket": "dst-logs-for-cn-siem",
+    "size_gb": 1739.83,
+    "objects": 75218366,
+    "monthly_cost": 304.3,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "无生命周期策略",
+      "已启用版本控制（可能有旧版本占用空间）",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 45.64
+  },
+  {
+    "account_id": "194112078216",
+    "account_name": "odp-inspect-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-inspect-cn-elk",
+    "size_gb": 31211.63,
+    "objects": 4058352,
+    "monthly_cost": 5458.91,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略",
+      "大桶建议配置智能分层或归档策略"
+    ],
+    "potential_saving": 818.84
+  },
+  {
+    "account_id": "194112078216",
+    "account_name": "odp-inspect-cn",
+    "region": "cn-northwest-1",
+    "bucket": "gehc-inspect-cn-mgmt",
+    "size_gb": 22.25,
+    "objects": 1102,
+    "monthly_cost": 3.89,
+    "has_lifecycle": false,
+    "versioned": false,
+    "suggestions": [
+      "无生命周期策略"
+    ],
+    "potential_saving": 0.58
+  },
+  {
+    "account_id": "194105738000",
+    "account_name": "odp-sde-cn",
+    "region": "cn-northwest-1",
+    "bucket": "sde-logs-to-cirt",
+    "size_gb": 0.81,
+    "objects": 403006,
+    "monthly_cost": 0.14,
+    "has_lifecycle": false,
+    "versioned": true,
+    "suggestions": [
+      "已启用版本控制（可能有旧版本占用空间）"
+    ],
+    "potential_saving": 0
+  }
+]
